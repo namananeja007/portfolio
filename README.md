@@ -50,10 +50,3 @@ npm run start
 
 ---
 
-## Deployment (Vercel Recommended)
-
-1. Push this repository to GitHub, GitLab, or Bitbucket.
-2. Import the repository in [Vercel](https://vercel.com/).
-3. Framework preset is automatically detected as **Next.js**.
-4. (Optional) Add `GITHUB_TOKEN` under **Project Settings → Environment Variables** if you want authenticated GitHub API requests.
-5. Click **Deploy**.
